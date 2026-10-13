@@ -1,0 +1,22 @@
+{
+  "local": {
+    "url": "http://127.0.0.1:55421",
+    "project_ref": null,
+    "status": "local"
+  },
+  "development": {
+    "url": "https://azcblpoqldvdqdypkdic.supabase.co",
+    "project_ref": "azcblpoqldvdqdypkdic",
+    "status": "active"
+  },
+  "staging": {
+    "url": null,
+    "project_ref": null,
+    "status": "not_provisioned"
+  },
+  "production": {
+    "url": null,
+    "project_ref": null,
+    "status": "not_provisioned"
+  }
+}
